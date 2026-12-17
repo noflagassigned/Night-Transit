@@ -1,0 +1,19 @@
+NIGHT TRANSIT    /    YOUR READING SHELF
+
+Drop your .epub files directly into this Books folder. You can add many
+at once. Keep the EPUBs beside this note without unzipping them.
+The shelf checks this folder whenever it opens and while you browse.
+
+In the game, press Start, use RB to reach Room, then select Books.
+On the keyboard, press B. You can also select the book in your compartment.
+To import files from elsewhere, use X on the shelf or drop them into the
+open shelf window. Importing makes a local copy beside this note.
+
+Choose a DRM-free, reflowable EPUB novel. No login or internet is required.
+A short original story is included so you can try the reader immediately.
+It is a reading sample outside established Archive State canon.
+
+Reading positions and bookmarks are stored locally in your user data.
+When installing a new build, copy your EPUB files to its Books folder.
+Keep your own backup of the originals. Never share your personal library
+by re-uploading the extracted game folder.

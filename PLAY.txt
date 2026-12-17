@@ -1,0 +1,340 @@
+NIGHT TRANSIT    /    02:37    /    THE ARCHIVE STATE EDITION
+Alessandro Chemello   •   Noflagassigned   •   The Archive State
+Windows beta   /   0.5.9
+
+Your ticket has already been paid for.
+Your destination is optional.
+You are not required to arrive.
+
+FIRST JOURNEY
+Extract the entire download into a new writable folder. Open
+Play Night Transit.cmd or launch NightTransit.exe if already unpacked.
+Start at low volume. Press Start or Esc for settings and B or Esc to return.
+
+THE ARCHIVE STATE
+Press B on your keyboard or choose Start > Room > Books. Use Left or
+Right on the shelf to switch between the collection and My books when
+the collection is installed. A or Enter opens a title. LB and RB turn
+pages. Drop personal EPUBs into Books. Your own local copies stay there.
+
+THE NIGHT READER
+
+Run Set up narration.cmd once to get offline Kokoro voices. In a book,
+press N or open the reading menu with A, then Up twice and A. Play with
+X, press B to follow along. In Read aloud use LB / RB to skip sentences.
+For the current page choose From this page. On a definition use L3 for
+Read here, Y to pronounce. In Bedtime choose a timer with Left / Right.
+See Narrator/Guide.md for voices, bilingual modes, setup and privacy.
+
+AFTER THE RAIN
+Start > Seat > Weather. Try Heavy Rain on Last Tram. Once the street is
+wet, switch to After the Rain. The sound eases before the glass clears.
+Try Coastal Fog on Inland Sea and Snowfall in the Sleeping District.
+Automatic takes about 27 minutes to cycle. Use Rainfall or RB in your
+seat to return to Manual. Older saves start in Manual with their rain
+level intact. New installations use Automatic.
+
+Start > Radio > Playlist > Station, then Station > 89.2 FM to stay on
+Night Weather. M opens all 66 recordings. Amber lines mark the 12 Night Weather
+pieces. For a mix across all five stations, choose Overnight and turn
+Shuffle on. Both are selected on new installs. Saved settings take priority.
+
+Picture > Test route > After the Rain, then Benchmark. Five scenes run
+for about 38 seconds in total. Rain • Uncapped removes the in-game cap.
+Rain • 30 min spends six minutes on each view using your current cap.
+Press B to cancel or X to copy the report at the end.
+
+THE LIVING WINDOW
+
+Start > Seat > Scenery. From Journey, press left once for Last Tram, twice
+for Inland Sea or three times for Sleeping District. All three also appear
+along the route. Try Picture > Graphics > Midnight Ultra with OLED night.
+Desktop and Balanced use lighter glass effects.
+
+Radio > Playlist > Living Window plays the twelve pieces added in 5.6.
+Radio > Station > 97.8 FM plays Office Hours.
+
+For shared reading, start with Start phone pairing.cmd on a trusted private
+network. Share only the intended book with F8 or the reading menu.
+See Phone pairing.md for privacy and setup details.
+
+PARALLEL READING   /   English to Simplified Chinese
+Run Set up translation.cmd once in the extracted game folder. It checks
+two official packages (about 20 MB online), then translates a sample.
+Offline setup and troubleshooting are in Translator/Sources.md.
+No book is uploaded. Translation is optional.
+
+Open Room > Books. Move the left stick to underline a word. Hold A and
+move the stick to extend the selection. Release A to translate. Press Y
+while holding A to take the paragraph. A short press still defines a word.
+With a mouse, drag across text. On touch, hold briefly, then drag.
+
+T or Reading menu > Parallel reading starts at the current passage.
+LB / RB move between paragraphs. D-pad left / right balances the columns.
+Click L3 to switch left / right between column balance and each text size.
+Up / down scroll. Tap minus or plus above a column to resize its text.
+Y switches between glass and black. X saves or removes the passage in
+Vocabulary. B returns to the book. Machine translation can make mistakes.
+
+THE READING ROOM
+Keep Dictionaries beside the EXE. No network is needed. Open Room >
+Books and select an EPUB. Try moving the left stick until a word is
+underlined. A opens the definition. A mouse click or a tap also works.
+The right stick still looks around. B dismisses the cursor or card.
+Use up/down or the wheel to scroll. For Chinese use left/right to cycle
+matching words and the character. X saves or removes a word.
+
+Press A with the cursor hidden (or click Aa) to open reading settings.
+Dictionary selects Automatic, English, Spanish, Chinese to English or Off.
+Automatic reads the EPUB language tag, with English as the default and
+Chinese detection for individual Han characters. Your override is saved
+for that book. Definition size adjusts the card text independently.
+
+Vocabulary opens your notebook. A shows a saved word and its passage.
+Press A again to return to the passage if the book is on your shelf.
+The notebook stores short excerpts locally in reading-01.json.words.
+Use X on a card to remove an entry. Definition coverage varies by word.
+For data credits and pronunciation details see Dictionaries/Sources.md.
+
+THE LONG CROSSING
+Open Start > Seat > Scenery. From Journey, press left four times. Close the
+menu with B. Follow the elevated road out to the river. Rain thins as
+you reach the bridge. Watch the windows above the bakery on the far
+bank. This section lasts about 2 minutes 42 seconds and repeats. Return
+to Journey at any time to ride the whole line, including the crossing.
+
+Try Picture > Night grade > OLED night and Graphics > Desktop. Ultra
+adds a second reflection in the glass, light scatter and surface detail.
+Fine film grain is optional under OLED. Keep an eye on heat and battery.
+Select Radio > Playlist > Crossing for the six Crossing pieces (about 33 min).
+Street noise follows Cabin volume. The canopy shelters you from rain.
+
+BENCHMARK
+Choose Picture > Test route. Pick 5.1 reference for the original four
+views in the current game or Crossing for the road, sky, ferry and bakery.
+Choose Benchmark. Each run takes about 30 seconds. The test has its own
+copy of the sample story. B or Esc stops it and returns you to settings.
+Late counts frames exceeding 1.5 times the target interval (25 ms at
+60 fps). P99 is the time that 99% of measured frames met or beat.
+Press X or C to copy details including the strict count, worst frame
+and stalls above 50 ms. Results stay on your computer.
+
+Run Desktop then Ultra with the same route, cap, grade, display and
+lighting options. The previous result appears during this play session.
+System uses a 40 fps reference. Both Uncapped tests remove the in-game
+limit and request V-Sync off only during measurement. They use a 60 fps
+reference. Display and driver limits may remain. These tests may draw
+more power and increase fan speed.
+
+PASSING LIGHT
+Press Start and choose Seat > Scenery > Station. Press B to close the
+menu. Watch a hanging lamp cross the wet platform and the light travel
+over the table. Try Coast for moonlight on the water. Journey resumes
+the changing route. You can leave the controls untouched.
+
+For the full effect use Picture > Graphics > Balanced or higher.
+Battery keeps the table lighting and uses simpler rain and scenery.
+OLED > Passing lights and Reflections control the cabin glow and glass.
+For a darker ride use Picture > Night grade > Extra dim or Blackroom.
+When using a fresh full download, copy your own EPUB files into the
+new Books folder. Keep the old folder until you have checked your shelf.
+
+For a shuffled trip through all 66 recordings, choose Radio > Playlist >
+Overnight, then set Shuffle to On just below Playlist. Press M
+or select Radio > Music library to browse all 66. Look for amber lines.
+Choose a title with A or Enter. X or F stars the highlighted
+recording. On touch, tap the title or its star. B or Esc closes the list.
+The music continues while you move between rooms.
+
+YOUR READING SHELF
+Drop as many DRM-free .epub novels as you like directly into the Books
+folder next to the game. Leave them zipped as .epub files. The shelf
+refreshes when you open it and every few seconds while you browse.
+Try the included short story, The Light Above the Bakery.
+
+Press Start > Room > Books. From the first row use D-pad Up, then A.
+You can also use the B key on a keyboard or interact with the physical
+book in the sleeper or reading booth. Room > On the table > Printed
+spread still lets you inspect the original illustration.
+
+On the shelf use the D-pad and A. X imports local EPUBs and Y opens
+the Books folder. You can also drag files onto the open shelf. Imported
+files are copied into Books. Byte-identical copies appear only once.
+
+  LB / RB or Left / Right   Turn pages      A / Enter    Reading menu
+  X / X key                 Bookmark        Y / F key    Black focus mode
+  Right stick / WASD        Look around     R3 / Home    Centre view
+  LT / RT                   Zoom out / in   Up / Down    Change station
+  Start / Tab               Game settings   View / R     Radio controls
+  B button / Esc            Back or close   [ / ]        Change station
+
+Press A or Enter, then Page & window. Use up/down to pick a row and
+left/right to preview changes. Press B or Esc to resume reading.
+
+  View             Cabin or Window only. L3 or V switches on the page.
+  Page side        Left or right. P switches on the page.
+  Background       Paper, OLED black behind the page only, or Transparent.
+  Text area blur   Off, Soft or Strong. Blur selects transparent text.
+  Motion           Moving or Still. The train and radio keep going.
+  Reading light    Dim the lettering separately from the scenery.
+  Look outside     Hide the page. Press A or tap to return. H also works.
+
+For text alone over the rain, choose Window only and Transparent.
+Tap the top or bottom of the text area to reveal controls for four
+seconds. Tap the centre to open reading settings. Y or F still gives you
+a fully black screen behind the text. Press again to restore your style.
+
+Press A, choose Page width and use left/right to make the page narrower
+or wider. The five widths run from 40% to 76%. On a keyboard use - and =
+directly on the page. The text reflows around your saved passage.
+
+While reading, drag the scene beside the book to look around. The mouse
+wheel zooms over the scene and turns pages over the text. Look controls
+are paused in black focus mode or with Motion set to Still.
+
+Tap Radio or Menu at the foot of the page, or use View or Start.
+Start opens Picture. LB / RB switch tabs. Use B or Esc to back out to
+your book. On the page itself, B or Esc puts the book away.
+D-pad up/down changes stations on the page, left/right in the cabin.
+Choose Radio > Playlist > Station to stay on one frequency.
+
+Tap the page margins or swipe to turn, the ribbon to mark your place,
+and the centre to see chapters, bookmarks and typography. Change type
+size, margins, spacing, typeface, the reading light or the window motion.
+Choose Back to shelf for a different book. Radio and train sounds continue.
+
+Reading positions and bookmarks save locally by book content. Copy your
+books to the Books folder of any later build. Keep a separate backup.
+This reader supports text-based, reflowable EPUBs. Protected editions,
+fixed layouts and comics are unsupported. Illustrations and publisher
+styles are omitted. The file size limit is 96 MiB.
+
+WINDOWS
+Extract the whole game ZIP into a fresh folder. Open Play Night Transit.cmd
+on Windows 10 or 11. On first launch it verifies and unpacks the included
+engine using Windows PowerShell. It works offline without administrator rights.
+For a manual start, open Runtime.zip and copy NightTransit.exe next to all
+twelve .pck files. In a direct build the EXE is already there. Open it to play.
+
+The Windows executable is unsigned. It uses OpenGL 3.3+.
+Keep all eight music and three art packs with NightTransit.pck even if you
+usually play with music turned off. If a pack is missing or damaged, extract
+a complete fresh ZIP and leave your saved preferences in place.
+
+STEAM DECK WITH WINDOWS
+Open the launcher once to extract the game. To play through Steam, add
+NightTransit.exe as a non-Steam game. Select the standard Gamepad layout.
+If using a separate controller utility, avoid sending keyboard and mouse
+shortcuts as well as gamepad buttons for the same action.
+
+Press Start to open the menu. Use LB and RB to switch tabs and B to go
+back. A tap in the lower-right corner also opens controls with hints off.
+At 1280 x 800 the game requests fullscreen unless launched with --windowed.
+
+CONTROLLER   /   Xbox button positions
+  L3                Stand up / sit down     Left stick    Walk when standing
+  Right stick       Look around             LT / RT       Zoom out / in
+  A                 Use centre object       B             Back / window seat
+  X                 Receiver on / off       Y             Reading lamp
+  D-pad left/right  Change station          D-pad up/down Lamp strength
+  LB                Sleeper curtains        RB            Rainfall
+  View / Back       Ticket                  R3            Toggle hints
+  Menu / Start      Open controls
+
+  In controls, LB / RB switch pages. D-pad up/down selects a row and
+  left/right adjusts it. Use A to activate and B to return. The same
+  interactions are available from the pages without aiming at objects.
+  Find Look speed and Stick dead zone on Picture. To exit, choose Rest
+  then Leave train.
+
+EXPLORE AT YOUR OWN PACE
+Start with low headphone volume. You can stay by the window indefinitely.
+Click the left stick to stand. Aim at the bed and press A to lie down,
+or choose Seat > Lie down. Use B to return to the window. Seated and
+standing positions change with a short fade. The sleeper and lounge have separate walking
+areas. Open the sliding door and use the opening to reach the lounge.
+The hallway is a glimpse between rooms. Use the signed door to return.
+
+  Seat     Visit the lounge or change seats. Dim the lamps, set the rain
+           or choose a landscape. Journey crosses ten
+           environments on a repeating 36 km route.
+  Room     Switch the ceiling light, open the door or move the radio.
+           Pour tea, wipe the pane and change the clock in five-minute steps.
+           Raise blanket affects the bed. Use On the table then Read to open
+           a book, ticket, postcard, timetable or newspaper.
+  Radio    Choose a station, library title, favourite or playlist.
+           Adjust music, wheels, rain and cabin sound. Mute all is on Rest.
+  Picture  Choose graphics quality, frame cap, brightness, controls and the
+           optional performance display. F3 also toggles the display.
+  OLED     Adjust the night grade, shadows, warmth, reflections, moisture,
+           dial, passing lights, grain and separate scene and menu brightness.
+           Black level check shows eight near-black patches.
+  Rest     Recline, or set the sleeper seat, bed or a lounge seat as your
+           preferred start position. Set a
+           timer if desired and select Sleep with black screen. It stops 3D
+           rendering. The mix fades over the timer's final 45 seconds.
+           Tap or press a button to return. Keep the app and device awake.
+
+STEAM DECK OLED   /   Suggested starting points
+Try OLED night, Balanced and a 45 fps cap at 90 Hz. Try Battery at 30 fps
+for less rendering work, or Quality with a 40 fps limit at 80 Hz. Set the
+game's limit to System if you use a system limiter. Frame targets, power
+draw and OLED appearance still need physical hardware tests.
+
+  Battery     75% 3D scale, simplified rain and no close building meshes
+  Balanced    90% 3D scale, 2× MSAA and nearby apartments
+  Quality    100% 3D scale, 2× MSAA and fine rain
+  Desktop    100% 3D scale, 4× MSAA and fine rain
+  Ultra      100% 3D scale, 4× MSAA and extra glass and material effects
+  Midnight Ultra adds finer reflections and OLED grading
+
+For a very dark room, try Extra dim or Blackroom. If the seat becomes hard
+to see, raise Shadow detail or return to OLED night. These are SDR settings.
+
+THE RECEIVER
+  91.4 FM    Night Transit   / Nocturnal electronics
+ 102.5 FM    Distant Cities  / Ambient
+ 106.9 FM    After Closing   / Electric piano
+  97.8 FM    Office Hours    / Instrumental lounge
+  89.2 FM    Night Weather   / Atmospheric electronica
+
+Start > Radio > Shuffle. A or Enter toggles it. Choose
+right for On, left for Off, or tap the row. It keeps the current song.
+With shuffle on, the radio plays each piece once in a random order
+within the chosen station or playlist. It remembers the current order
+when you close the game. A different playlist or station gets a fresh order.
+On the Music library row use left or right for previous or next. A opens
+the full library. Picking a title plays it directly. From a book, press
+View to open Radio and B to resume the same page.
+
+Three stations play 16 pieces each. Office Hours plays six.
+Night Weather plays twelve. Overnight visits all 66 before repeating.
+The programme lasts 5 h 57 min 07 sec. Moonlight plays the six pieces from 4.6
+in 31 min 46 sec. Late Set still plays the previous nine. Choosing a track
+outside the selected set returns to Station mode.
+A new installation opens with Arc Lamps. Saved track choices take priority.
+The receiver sound follows its position and your view. The door, bed,
+curtains, weather and terrain also affect the soundscape.
+
+KEYBOARD, MOUSE AND TOUCH
+  J                Lounge / sleeper         M             Music library
+  E                Stand up / sit down      WASD          Walk
+  Drag or arrows   Look                     Wheel         Zoom
+  Q                Lie down                 Space         Return to seat
+  Click or Enter   Use object               Esc           Menu / back
+  L / V            Reading / ceiling light  O             Door
+  C / G            Curtains / rainfall      R             Receiver
+  [ / ]            Change station           F             Favourite
+  - / =            Lamp strength            T             Ticket
+  H                Toggle hints             F11           Full screen
+  Tab / Shift+Tab  Change page              Arrows        Select / adjust
+
+Swipe to look. Tap an object to use it, or tap the bare table or lower
+right corner for controls. When standing, drag the lower left area to
+walk. Swipe on the right to look. Mouse users can also right-click for
+controls. In the sleeper, drag the radio's left knob for volume or the right knob to tune.
+
+Preferences and favourites save locally to seat-04.cfg in Godot's user
+data directory on desktop. The most recent seat-03, seat-02 or seat-01
+settings are imported when present and left intact. The journey and current recording restart when you relaunch.
+Godot Engine and third-party notices accompany the build.

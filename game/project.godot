@@ -1,0 +1,57 @@
+config_version=5
+[application]
+config/name="Night Transit — 02·37"
+config/version="0.5.9"
+run/main_scene="res://boot.tscn"
+boot_splash/bg_color=Color(0.005,0.01,0.017,1)
+boot_splash/show_image=false
+boot_splash/minimum_display_time=0
+run/max_fps=60
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=0
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.01,0.018,0.028,1)
+anti_aliasing/quality/msaa_3d=1
+textures/default_filters/anisotropic_filtering_level=3
+
+[shader_globals]
+atmosphere={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+encounter={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+service={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+cabin_light={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+outside_state={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+travel_light={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+room={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+optics={
+"type": "vec4",
+"value": Vector4(1, 0, 0, 1)
+}

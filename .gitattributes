@@ -1,0 +1,8 @@
+# Preserve binary checksums, release fixtures and pinned attribution files.
+* -text
+*.glb binary
+*.ogg binary
+*.png binary
+*.ttf binary
+*.ntsample binary
+*.epub binary

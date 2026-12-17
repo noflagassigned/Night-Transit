@@ -5,10 +5,11 @@ The Archive State, creative direction and novels by Alessandro Chemello.
 Development with AI assistance. Original instrumental music made with
 algorithmic composition and synthesis.
 
-The five book editions are included for personal reading. Copyright
-remains with their rights holders. This download grants no permission
-to republish the books, recordings or game. Third-party components
-retain their own licences and permissions as detailed below.
+For original software terms see LICENSE and NOTICE.md. Community
+builds may include original game assets as described in ASSETS.md.
+The five novel editions in the official download are for personal
+reading only and are excluded from these grants. Third-party material
+retains its own terms.
 
 ENGINE AND TYPE
 Godot Engine 4.7.2. Copyright Godot Engine contributors and founding

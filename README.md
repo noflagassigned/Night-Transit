@@ -6,7 +6,7 @@
 
 ### [Download for Windows · 5.9 · Free · 375 MiB](https://github.com/noflagassigned/Night-Transit/archive/refs/tags/v5.9.zip)
 
-[Release notes](https://github.com/noflagassigned/Night-Transit/releases/tag/v5.9) · [Installation](#installation) · [The books](#the-books)
+[Build or contribute](CONTRIBUTING.md) · [Release notes](https://github.com/noflagassigned/Night-Transit/releases/tag/v5.9) · [Installation](#installation) · [The books](#the-books)
 
 <img src="screens/last-tram.png" width="900" alt="An amber reading lamp, a cup and a radio beside a rainy train window. A yellow tram passes across the water.">
 
@@ -22,7 +22,7 @@ Night Transit is a quiet, first-person night train journey through the Archive S
 
 ## Installation
 
-1. [Download Night-Transit-5.9.zip](https://github.com/noflagassigned/Night-Transit/archive/refs/tags/v5.9.zip). GitHub’s green Code button downloads only the material on this page.
+1. [Download Night-Transit-5.9.zip](https://github.com/noflagassigned/Night-Transit/archive/refs/tags/v5.9.zip). GitHub’s green Code button downloads the source project.
 2. Extract the whole ZIP to a new writable folder. Open the extracted **Night-Transit-5.9** folder and double-click **Play Night Transit.cmd**. This unsigned Windows build checks and unpacks the included engine on first launch.
 3. Start with the volume low. Press **Esc** or **Start** for settings. Choose **Room → Books** for the shelf or **Radio → Music library** to pick a recording.
 
@@ -70,3 +70,16 @@ Five stations, 66 original recordings and almost six hours of instrumental music
 ---
 
 **Windows beta** · Created by Alessandro Chemello / Noflagassigned using AI-assisted development, algorithmic composition and synthesis. The books are provided for personal reading. See [credits and rights](CREDITS.txt) and the accompanying third-party notices.
+
+## Fork the game
+
+[**Contributor guide**](CONTRIBUTING.md) · [Report a bug](https://github.com/noflagassigned/Night-Transit/issues) · [Architecture and artwork](project/DESIGN.md)
+
+Fork **main**, import **game/project.godot** in Godot 4.7.2 standard and press **F5**. The project includes the original game code, shaders, media, asset generators, sample story, tests and packaging tools. The five novels are in the official Windows download only.
+
+| Material | What you can do |
+| --- | --- |
+| Original code | [MPL 2.0](LICENSE). Use it commercially or privately. When distributing modified covered files, provide their corresponding source under the MPL. |
+| Original game assets | [Noncommercial community builds with credit](ASSETS.md). Mark forks as unofficial. |
+| Novels, covers, Archive State lore and branding | Reserved. The official book download is for personal reading. Exclude the novels from distributed forks. |
+| Third-party components | [Separate license notices](NOTICE.md) apply. |

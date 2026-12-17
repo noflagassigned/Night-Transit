@@ -1,0 +1,42 @@
+NIGHT TRANSIT    ·    02:37    ·    THE ARCHIVE STATE EDITION
+
+Created by Alessandro Chemello   /   Noflagassigned
+The Archive State, creative direction and novels by Alessandro Chemello.
+Development with AI assistance. Original instrumental music made with
+algorithmic composition and synthesis.
+
+For original software terms see LICENSE and NOTICE.md. Community
+builds may include original game assets as described in ASSETS.md.
+The five novel editions in the official download are for personal
+reading only and are excluded from these grants. Third-party material
+retains its own terms.
+
+ENGINE AND TYPE
+Godot Engine 4.7.2. Copyright Godot Engine contributors and founding
+authors. MIT licence and bundled library notices in Godot-LICENSE.txt
+and Godot-COPYRIGHT.txt. https://godotengine.org/license/
+Noto Serif and Noto Sans SC. SIL Open Font License 1.1.
+See NotoSerif-LICENSE.txt and Dictionaries/OFL.txt.
+
+REFERENCE LIBRARY
+See Dictionaries/Sources.md for sources, contributors and adaptations.
+English definitions from Princeton WordNet 3.0 and pronunciation from
+Carnegie Mellon University CMUdict. See WordNet.txt and CMU.txt there.
+Spanish Wiktionary contributors via Kaikki.org and Wiktextract (es.ntd).
+CC-CEDICT contributors via MDBG, based on CEDICT by Paul Andrew
+Denisowski (zh.ntd). Both adapted databases are separately offered
+under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/
+
+LANGUAGE TOOLS
+See Translator/Sources.md, README.md and licence files in Translator.
+Argos English–Chinese 1.9, based on OPUS-MT by Jörg Tiedemann and
+Santhosh Thottingal (EAMT 2020). Model data used unchanged, unused
+Stanza files omitted. https://creativecommons.org/licenses/by/4.0/
+OpenCC by BYVoid and contributors, TSCharacters under Apache 2.0.
+Embedded CPython 3.12.10 by the Python Software Foundation and
+contributors. See Translator/LICENSE.txt for bundled notices.
+
+Optional installers fetch additional third-party software and model
+data under separate terms. The Kokoro voice pack, sherpa-onnx, Hy-MT3,
+llama.cpp, CTranslate2 and SentencePiece runtime downloads are separate.
+See Narrator/Guide.md and Translator/Sources.md for sources and details.

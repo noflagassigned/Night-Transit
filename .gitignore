@@ -1,0 +1,18 @@
+.godot/
+__pycache__/
+*.tmp
+*.log
+build/
+*.exe
+*.x86_64
+*.pck
+# Imported books and reading positions are personal data.
+Books/
+*.[Ee][Pp][Uu][Bb]
+!/project/sample/The Light Above the Bakery.epub
+reading-01.json*
+/Dictionaries/
+*.json.words*
+
+/Translator/
+*.json.translations/

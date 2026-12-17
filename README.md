@@ -4,9 +4,9 @@
 
 **The Archive State Edition** · Alessandro Chemello · Noflagassigned
 
-### [Download for Windows · 5.9 · Free · 375 MiB](https://github.com/noflagassigned/Night-Transit/releases/download/v5.9/Night-Transit-5.9-Windows.zip)
+### [Download for Windows · 5.9 · Free · 375 MiB](https://github.com/noflagassigned/Night-Transit/archive/refs/tags/v5.9.zip)
 
-[Release notes and checksum](https://github.com/noflagassigned/Night-Transit/releases/tag/v5.9) · [Installation](#installation) · [The books](#the-books)
+[Release notes](https://github.com/noflagassigned/Night-Transit/releases/tag/v5.9) · [Installation](#installation) · [The books](#the-books)
 
 <img src="screens/last-tram.png" width="900" alt="An amber reading lamp, a cup and a radio beside a rainy train window. A yellow tram passes across the water.">
 
@@ -22,8 +22,8 @@ Night Transit is a quiet, first-person night train journey through the Archive S
 
 ## Installation
 
-1. [Download Night-Transit-5.9-Windows.zip](https://github.com/noflagassigned/Night-Transit/releases/download/v5.9/Night-Transit-5.9-Windows.zip). GitHub’s green Code button downloads only the material on this page.
-2. Extract the whole ZIP to a new writable folder. Open **Night Transit 5.9** and double-click **Play Night Transit.cmd**. This unsigned Windows build checks and unpacks the included engine on first launch.
+1. [Download Night-Transit-5.9.zip](https://github.com/noflagassigned/Night-Transit/archive/refs/tags/v5.9.zip). GitHub’s green Code button downloads only the material on this page.
+2. Extract the whole ZIP to a new writable folder. Open the extracted **Night-Transit-5.9** folder and double-click **Play Night Transit.cmd**. This unsigned Windows build checks and unpacks the included engine on first launch.
 3. Start with the volume low. Press **Esc** or **Start** for settings. Choose **Room → Books** for the shelf or **Radio → Music library** to pick a recording.
 
 Windows 10 or 11, 64-bit, with OpenGL 3.3. Keyboard and mouse or gamepad. English interface. The train, books, music and dictionaries work offline without an account.
@@ -59,7 +59,7 @@ Bring your own reflowable, DRM-free EPUBs by dropping them into **Books**. Switc
 
 Use **Page & window** to put the text on either side of the screen, give it a black background or let the rain show through. Click a word or point with the left stick and press **A** to look it up.
 
-Enhanced read-aloud voices and English-to-Simplified-Chinese translation need separate downloads for setup. Speech and translation run locally and may make mistakes. See **Narrator/Guide.md** and **Translator/Sources.md**. Optional phone sharing uses unencrypted local traffic. Read **Phone pairing.md** first and use it only on trusted private Wi-Fi.
+Enhanced read-aloud voices and English-to-Simplified-Chinese translation need separate downloads for setup. Leave the two model parts together. Translation setup joins and checks them automatically. Speech and translation run locally and may make mistakes. See **Narrator/Guide.md** and **Translator/Sources.md**. Optional phone sharing uses unencrypted local traffic. Read **Phone pairing.md** first and use it only on trusted private Wi-Fi.
 
 ## On the air
 
